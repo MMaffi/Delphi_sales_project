@@ -1,0 +1,27 @@
+inherited ViewProdutosBuscar: TViewProdutosBuscar
+  Caption = 'Produtos Buscar'
+  StyleElements = [seFont, seClient, seBorder]
+  TextHeight = 13
+  inherited pnTopo: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    inherited Label1: TLabel
+      StyleElements = [seFont, seClient, seBorder]
+    end
+    inherited edtBuscar: TEdit
+      StyleElements = [seFont, seClient, seBorder]
+    end
+  end
+  inherited pnGrid: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+  end
+  inherited pnRodape: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+  end
+  inherited pnTotal: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    inherited lbTotal: TLabel
+      Height = 19
+      StyleElements = [seFont, seClient, seBorder]
+    end
+  end
+end

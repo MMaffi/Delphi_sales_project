@@ -1,0 +1,97 @@
+unit Model.Produtos.DM;
+
+interface
+
+uses
+  System.SysUtils,
+  System.Classes,
+  Model.Conexao.DM, FireDAC.Stan.Intf, FireDAC.Stan.Option, FireDAC.Stan.Param,
+  FireDAC.Stan.Error, FireDAC.DatS, FireDAC.Phys.Intf, FireDAC.DApt.Intf,
+  FireDAC.Stan.Async, FireDAC.DApt, Data.DB, FireDAC.Comp.DataSet,
+  FireDAC.Comp.Client;
+
+type
+  TModelProdutosDM = class(TDataModule)
+    QProdutosCadastro: TFDQuery;
+    QProdutosBusca: TFDQuery;
+    QLook: TFDQuery;
+    QProdutosCadastroID: TIntegerField;
+    QProdutosCadastroID_SUBGRUPO: TIntegerField;
+    QProdutosCadastroNOME: TStringField;
+    QProdutosCadastroDESCRICAO: TStringField;
+    QProdutosCadastroPRECO_CUSTO: TFMTBCDField;
+    QProdutosCadastroPORCENTAGEM: TFMTBCDField;
+    QProdutosCadastroPRECO_VENDA: TFMTBCDField;
+    QProdutosCadastroUNIDADE: TStringField;
+    QProdutosCadastroCODIGO_BARRAS: TStringField;
+    QLookNOME: TStringField;
+    QProdutosBuscaID: TIntegerField;
+    QProdutosBuscaNOME: TStringField;
+    QProdutosBuscaPRECO_CUSTO: TFMTBCDField;
+    QProdutosBuscaPORCENTAGEM: TFMTBCDField;
+    QProdutosBuscaPRECO_VENDA: TFMTBCDField;
+    QProdutosBuscaUNIDADE: TStringField;
+    QProdutosBuscaCODIGO_BARRAS: TStringField;
+    QProdutosBuscaID_SUBGRUPO: TIntegerField;
+    QProdutosBuscaSUBGRUPO: TStringField;
+  private
+
+  public
+    procedure ValidarDadosQueryCadastro;
+    procedure SubgruposBuscar(const ACondicao: String);
+    procedure CadastrarGet(const AIdProduto: Integer);
+    procedure LookSubgrupos(const AIdProduto: Integer);
+  end;
+
+var
+  ModelProdutosDM: TModelProdutosDM;
+
+implementation
+
+{%CLASSGROUP 'Vcl.Controls.TControl'}
+
+{$R *.dfm}
+
+procedure TModelProdutosDM.CadastrarGet(const AIdProduto: Integer);
+begin
+  QProdutosCadastro.Close;
+  QProdutosCadastro.SQL.Clear;
+  QProdutosCadastro.SQL.Add('select * from produtos');
+  QProdutosCadastro.SQL.Add('where(id = :IdProduto)');
+  QProdutosCadastro.ParamByName('IdProduto').AsInteger := AIdProduto;
+  QProdutosCadastro.Open;
+end;
+
+procedure TModelProdutosDM.SubgruposBuscar(const ACondicao: String);
+begin
+  QProdutosBusca.Close;
+  QProdutosBusca.SQL.Clear;
+  QProdutosBusca.SQL.Add('select');
+  QProdutosBusca.SQL.Add('produtos.ID,');
+  QProdutosBusca.SQL.Add('produtos.NOME,');
+  QProdutosBusca.SQL.Add('produtos.PRECO_CUSTO,');
+  QProdutosBusca.SQL.Add('produtos.PORCENTAGEM,');
+  QProdutosBusca.SQL.Add('produtos.PRECO_VENDA,');
+  QProdutosBusca.SQL.Add('produtos.UNIDADE,');
+  QProdutosBusca.SQL.Add('produtos.CODIGO_BARRAS,');
+  QProdutosBusca.SQL.Add('produtos.ID_SUBGRUPO,');
+  QProdutosBusca.SQL.Add('subgrupos.NOME as Subgrupo');
+  QProdutosBusca.SQL.Add('from produtos');
+  QProdutosBusca.SQL.Add('JOIN subgrupos on (subgrupos.id = produtos.id_subgrupo)');
+  QProdutosBusca.SQL.Add(ACondicao);
+  QProdutosBusca.Open;
+end;
+
+procedure TModelProdutosDM.LookSubgrupos(const AIdProduto: Integer);
+begin
+  QLook.Close;
+  QLook.ParamByName('IdProduto').AsInteger := AIdProduto;
+  QLook.Open;
+end;
+
+procedure TModelProdutosDM.ValidarDadosQueryCadastro;
+begin
+  // Validar Cadastro
+end;
+
+end.

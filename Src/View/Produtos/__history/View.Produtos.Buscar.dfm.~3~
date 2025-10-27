@@ -1,0 +1,87 @@
+inherited ViewProdutosBuscar: TViewProdutosBuscar
+  Caption = 'Produtos Buscar'
+  StyleElements = [seFont, seClient, seBorder]
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  TextHeight = 13
+  inherited pnTopo: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    inherited Label1: TLabel
+      StyleElements = [seFont, seClient, seBorder]
+    end
+    inherited edtBuscar: TEdit
+      StyleElements = [seFont, seClient, seBorder]
+    end
+  end
+  inherited pnGrid: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    inherited DBGrid1: TDBGrid
+      Columns = <
+        item
+          Expanded = False
+          FieldName = 'ID'
+          Width = 62
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'NOME'
+          Width = 298
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'PRECO_CUSTO'
+          Width = 84
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'PORCENTAGEM'
+          Width = 75
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'PRECO_VENDA'
+          Width = 85
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'UNIDADE'
+          Width = 45
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'CODIGO_BARRAS'
+          Width = 104
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'ID_SUBGRUPO'
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'SUBGRUPO'
+          Visible = True
+        end>
+    end
+  end
+  inherited pnRodape: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+  end
+  inherited pnTotal: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    inherited lbTotal: TLabel
+      Height = 19
+      StyleElements = [seFont, seClient, seBorder]
+    end
+  end
+  inherited DataSource1: TDataSource
+    DataSet = ModelProdutosDM.QProdutosBusca
+  end
+end

@@ -1,0 +1,13 @@
+inherited ViewCidadesCadastrar: TViewCidadesCadastrar
+  Caption = 'Cidades Cadastrar/Alterar'
+  StyleElements = [seFont, seClient, seBorder]
+  ExplicitLeft = 2
+  TextHeight = 15
+  inherited pnDados: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    ExplicitLeft = 8
+  end
+  inherited pnRodape: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+  end
+end

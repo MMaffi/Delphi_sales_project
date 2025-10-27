@@ -1,0 +1,19 @@
+unit Excepitions.FieldName;
+
+interface
+
+uses
+  System.SysUtils;
+
+type
+  ExceptionsFieldName = class()
+
+  private
+    FFieldName: String;
+  public
+    property FieldName: String read FFieldName write FFieldName;
+  end;
+
+implementation
+
+end.

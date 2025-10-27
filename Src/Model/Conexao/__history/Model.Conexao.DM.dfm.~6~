@@ -1,0 +1,13 @@
+object ModelConexaoDM: TModelConexaoDM
+  Height = 299
+  Width = 528
+  object FDGUIxWaitCursor1: TFDGUIxWaitCursor
+    Provider = 'Forms'
+    Left = 72
+    Top = 104
+  end
+  object FDPhysFBDriverLink1: TFDPhysFBDriverLink
+    Left = 56
+    Top = 168
+  end
+end

@@ -1,0 +1,27 @@
+unit View.Herançaspas.Cadastrar;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.Buttons, Vcl.ExtCtrls;
+
+type
+  TViewHerançaspasCadastrar = class(TForm)
+    pnDados: TPanel;
+    pnRodape: TPanel;
+    BitBtn1: TBitBtn;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  ViewHerançaspasCadastrar: TViewHerançaspasCadastrar;
+
+implementation
+
+{$R *.dfm}
+
+end.

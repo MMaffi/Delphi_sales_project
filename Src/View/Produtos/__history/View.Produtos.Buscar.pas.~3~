@@ -1,0 +1,39 @@
+unit View.Produtos.Buscar;
+
+interface
+
+uses
+  Winapi.Windows,
+  Winapi.Messages,
+  System.SysUtils,
+  System.Variants,
+  System.Classes,
+  Vcl.Graphics,
+  Vcl.Controls,
+  Vcl.Forms,
+  Vcl.Dialogs,
+  View.Herancas.Buscar,
+  Data.DB,
+  Vcl.Menus,
+  Vcl.StdCtrls,
+  Vcl.Buttons,
+  Vcl.ExtCtrls,
+  Vcl.Grids,
+  Vcl.DBGrids;
+
+type
+  TViewProdutosBuscar = class(TViewHerancasBuscar)
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  ViewProdutosBuscar: TViewProdutosBuscar;
+
+implementation
+
+{$R *.dfm}
+
+end.

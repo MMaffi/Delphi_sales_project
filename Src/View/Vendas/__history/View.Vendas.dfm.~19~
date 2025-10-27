@@ -1,0 +1,868 @@
+object ViewVendas: TViewVendas
+  Left = 0
+  Top = 0
+  BorderIcons = [biSystemMenu, biMaximize]
+  Caption = 'Vendas PDV'
+  ClientHeight = 569
+  ClientWidth = 1104
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  KeyPreview = True
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  TextHeight = 15
+  object Label14: TLabel
+    Left = 190
+    Top = 14
+    Width = 65
+    Height = 15
+    Caption = 'Data venda: '
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -12
+    Font.Name = 'Segoe UI'
+    Font.Style = []
+    ParentFont = False
+  end
+  object DBText2: TDBText
+    Left = 261
+    Top = 14
+    Width = 81
+    Height = 19
+    DataField = 'DATA'
+    DataSource = DS_VendasCadastrar
+  end
+  object Label15: TLabel
+    Left = 198
+    Top = 22
+    Width = 65
+    Height = 15
+    Caption = 'Data venda: '
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -12
+    Font.Name = 'Segoe UI'
+    Font.Style = []
+    ParentFont = False
+  end
+  object DBText3: TDBText
+    Left = 269
+    Top = 22
+    Width = 81
+    Height = 19
+    DataField = 'DATA'
+    DataSource = DS_VendasCadastrar
+  end
+  object pnBackTudo: TPanel
+    Left = 0
+    Top = 0
+    Width = 1104
+    Height = 569
+    Align = alClient
+    BevelOuter = bvNone
+    Padding.Left = 20
+    Padding.Top = 20
+    Padding.Right = 20
+    Padding.Bottom = 20
+    TabOrder = 0
+    object pnMsgTopo: TPanel
+      Left = 20
+      Top = 20
+      Width = 1064
+      Height = 41
+      Align = alTop
+      BevelOuter = bvNone
+      Color = 15456255
+      Padding.Left = 10
+      ParentBackground = False
+      TabOrder = 0
+      object lbMsg: TLabel
+        Left = 10
+        Top = 0
+        Width = 1054
+        Height = 41
+        Align = alClient
+        Caption = 'Tecle F2 para iniciar uma nova venda'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -21
+        Font.Name = 'Segoe UI'
+        Font.Style = [fsBold]
+        ParentFont = False
+        Layout = tlCenter
+        ExplicitWidth = 360
+        ExplicitHeight = 30
+      end
+    end
+    object pnCorpo: TPanel
+      Left = 20
+      Top = 61
+      Width = 1064
+      Height = 488
+      Align = alClient
+      BevelOuter = bvNone
+      Padding.Top = 5
+      TabOrder = 1
+      object pnCorpoEsquerda: TPanel
+        Left = 0
+        Top = 5
+        Width = 353
+        Height = 483
+        Margins.Bottom = 10
+        Align = alLeft
+        BevelOuter = bvNone
+        Padding.Right = 10
+        TabOrder = 0
+        object Label2: TLabel
+          AlignWithMargins = True
+          Left = 0
+          Top = 0
+          Width = 343
+          Height = 21
+          Margins.Left = 0
+          Margins.Top = 0
+          Margins.Right = 0
+          Align = alTop
+          Caption = 'Lan'#231'amento'
+          Font.Charset = ANSI_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -16
+          Font.Name = 'Segoe UI'
+          Font.Style = [fsBold]
+          ParentFont = False
+          ExplicitWidth = 94
+        end
+        object edtLancamento: TEdit
+          AlignWithMargins = True
+          Left = 0
+          Top = 24
+          Width = 343
+          Height = 29
+          Margins.Left = 0
+          Margins.Top = 0
+          Margins.Right = 0
+          Margins.Bottom = 10
+          Align = alTop
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -16
+          Font.Name = 'Segoe UI'
+          Font.Style = [fsBold]
+          ParentFont = False
+          TabOrder = 0
+        end
+        object Panel1: TPanel
+          Left = 0
+          Top = 63
+          Width = 207
+          Height = 354
+          Align = alClient
+          BevelOuter = bvNone
+          Padding.Right = 10
+          TabOrder = 1
+          object Label3: TLabel
+            AlignWithMargins = True
+            Left = 0
+            Top = 68
+            Width = 197
+            Height = 21
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Align = alTop
+            Caption = 'Valor Unit'#225'rio'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ExplicitWidth = 107
+          end
+          object Label4: TLabel
+            AlignWithMargins = True
+            Left = 0
+            Top = 0
+            Width = 197
+            Height = 21
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Align = alTop
+            Caption = 'Quantidade'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ExplicitWidth = 90
+          end
+          object Label5: TLabel
+            AlignWithMargins = True
+            Left = 0
+            Top = 136
+            Width = 197
+            Height = 21
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Align = alTop
+            Caption = '- Desconto'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ExplicitWidth = 82
+          end
+          object Label6: TLabel
+            AlignWithMargins = True
+            Left = 0
+            Top = 204
+            Width = 197
+            Height = 21
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Align = alTop
+            Caption = '+ Acr'#233'scimo'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ExplicitWidth = 94
+          end
+          object Label7: TLabel
+            AlignWithMargins = True
+            Left = 0
+            Top = 272
+            Width = 197
+            Height = 21
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Align = alTop
+            Caption = 'Total L'#237'quido'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ExplicitWidth = 100
+          end
+          object edtQuantidade: TDBEdit
+            AlignWithMargins = True
+            Left = 0
+            Top = 24
+            Width = 197
+            Height = 29
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Margins.Bottom = 15
+            Align = alTop
+            Color = clBtnFace
+            DataField = 'QUANTIDADE'
+            DataSource = DS_VendasItensListar
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ReadOnly = True
+            TabOrder = 0
+          end
+          object edtValorUnitario: TDBEdit
+            AlignWithMargins = True
+            Left = 0
+            Top = 92
+            Width = 197
+            Height = 29
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Margins.Bottom = 15
+            Align = alTop
+            Color = clBtnFace
+            DataField = 'VALOR_UNITARIO'
+            DataSource = DS_VendasItensListar
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ReadOnly = True
+            TabOrder = 1
+          end
+          object edtDesconto: TDBEdit
+            AlignWithMargins = True
+            Left = 0
+            Top = 160
+            Width = 197
+            Height = 29
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Margins.Bottom = 15
+            Align = alTop
+            Color = clBtnFace
+            DataField = 'DESCONTO'
+            DataSource = DS_VendasItensListar
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ReadOnly = True
+            TabOrder = 2
+          end
+          object edtAcrescimo: TDBEdit
+            AlignWithMargins = True
+            Left = 0
+            Top = 228
+            Width = 197
+            Height = 29
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Margins.Bottom = 15
+            Align = alTop
+            Color = clBtnFace
+            DataField = 'ACRESCIMO'
+            DataSource = DS_VendasItensListar
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ReadOnly = True
+            TabOrder = 3
+          end
+          object edtTotalLiquido: TDBEdit
+            AlignWithMargins = True
+            Left = 0
+            Top = 296
+            Width = 197
+            Height = 29
+            Margins.Left = 0
+            Margins.Top = 0
+            Margins.Right = 0
+            Margins.Bottom = 15
+            Align = alTop
+            Color = clBtnFace
+            DataField = 'TOTAL_LIQUIDO'
+            DataSource = DS_VendasItensListar
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -16
+            Font.Name = 'Segoe UI'
+            Font.Style = [fsBold]
+            ParentFont = False
+            ReadOnly = True
+            TabOrder = 4
+          end
+        end
+        object Panel2: TPanel
+          Left = 207
+          Top = 63
+          Width = 136
+          Height = 354
+          Align = alRight
+          BevelOuter = bvNone
+          Padding.Right = 10
+          TabOrder = 2
+          object Panel3: TPanel
+            Left = 0
+            Top = 0
+            Width = 126
+            Height = 121
+            Align = alTop
+            BevelOuter = bvNone
+            TabOrder = 0
+            object imgFoto: TImage
+              AlignWithMargins = True
+              Left = 3
+              Top = 3
+              Width = 120
+              Height = 115
+              Align = alClient
+              Center = True
+              Picture.Data = {
+                0954506E67496D61676589504E470D0A1A0A0000000D49484452000000300000
+                00300802000000D8606ED0000000FF69434350696363000018D36360603CC100
+                042C060C0CB979254541EE4E0A1191510AEC0F181881100C12938B0B187003A0
+                AA6FD7206A2FEB32900E3853528B9381F407205629025A0E345204C8164987B0
+                3540EC2408DB06C42E2F292801B20340ECA2902067203B05C8D64847622721B1
+                930B8A40EA7B806C9BDC9CD26484BB197852F3428381340710CB3014330431B8
+                333881FC0F5192BF8881C1E22B0303F3048458D24C0686EDAD0C0C12B710622A
+                0B1818F85B1818B69D478821C2A420B128112CC402C44C69690C0C9F963330F0
+                463230085F6060E08A8605040EB72980DDE6CE900F84E90C390CA940114F863C
+                8664063D20CB88C180C190C10C00A6D63F3FDAD7E90D00000006624B474400FF
+                00FF00FFA0BDA793000001167A5458745261772070726F66696C652074797065
+                20696363000078DA9D535B8EC3200CFCE7143D02F809C72124487BFF0BD4BCB2
+                D936FDD85A22482333638F1DF7538A7BB42016E75B8412FD0AC27EC92E879202
+                032901788E9C3883F77AF417F39CE124082AAAFF323A5935557765DE11F66F19
+                DD3FF39390B0A28CFE7D9D309033177AF7A3D040B36212BDE2104FFC4F3E9685
+                3B55B3D4EB2008BC5A6F3693193D94834C018826708B3BF9F4C006A0B004E254
+                C662BE16E5D5DAAFE9CBA3222C0733AF84D58A11A8616C73B7C23DC1B9069790
+                9AA11361ACA3274CFE3611526AF7A69147817B7ECD73C3F33C87107B2B9B947A
+                47D8F6E5755DD44B5090701D3FAD598A457F08796CEACE690C69AE59E6ED6D8F
+                3E9977EFDDAAF9A8108C000000016F724E5401CFA2779A000000257445587464
+                6174653A63726561746500323032352D31302D31355431333A32373A32332B30
+                303A303036358EC10000002574455874646174653A6D6F646966790032303235
+                2D31302D31355431333A32373A32322B30303A3030E11F3DC900000028744558
+                74646174653A74696D657374616D7000323032352D31302D31355431333A3237
+                3A32332B30303A3030107D17A20000001E744558746963633A636F7079726967
+                687400476F6F676C6520496E632E2032303136AC0B3338000000147445587469
+                63633A6465736372697074696F6E0073524742BA9073070000005A655849664D
+                4D002A000000080005011200030000000100010000011A000500000001000000
+                4A011B0005000000010000005201280003000000010002000002130003000000
+                010001000000000000000000480000000100000048000000011F52F73400000C
+                194944415478DAB559097314C7157EDD33B3B3BBBA10B610B609A710BA258484
+                8410E210C88254705C0E7192A29294F3BBEC4A2A8ECB8E133B455C608C398424
+                248404E816E246E290B0D0B5DA638EEEBCEE99D99D1598CB4E17AC667B66BABF
+                7EEF7BE712000D8003580040400C0E149C41997B21FF2AA0CBBF26076F3EF9E4
+                F2917A407157619C242755F100179324F50AE502894ADCDB72893440F8BEF75D
+                BE8C4B2B7249FB2703A21E204807A4E027F176A5F28B7C133C28C481E2DC158F
+                33B9138757181E20F99683C9774E22C039A76272599604847222F29273549F1F
+                1077DE610AB0D4D2AF00C81117E57EA9A70069CEE21C6C908258262192060852
+                682420F8098080270F99D22A32469158F18BE9C02529010A40D455594AB04996
+                B0D483AF32526F11FF97A4081439610BAB72A89B7A082FB97349536C25567289
+                D70544E55B2C0D908F21CB4440C4DE1EFF3D40AA3B2F56B1C55DFEEA40DC913C
+                98DF661DDEE084EDB81BEE638867F612930F9022FFD91210270AE196A5AABA65
+                9A441E8C735B5555DBB6907138C11D117A178AA2D8B64D885407C7D7810B7B90
+                825775309DF323149B48C9710F0DBEEA4968B9CAA44BD0743DA8C56331B04D50
+                28D836A50AB36D8FA6CC01A1AA8A69E224689A625936E769E21168F03F3A2FAA
+                5125882BC6A3316E27048BC1225250DCA5822A017992F4DBA3FC1200AE6C6FDC
+                8D67EBBDD805CC126742E88CE3C6280014922380E5A41122A4F8A950CDB412C2
+                86383AA330D874E79EFDB66974779E01C5023BEE12984B95B9808863E90EF55C
+                26791A5521905155555F5E5E353171EFDCC91324ACF05804A5EF118AE1AE0E2C
+                4A85B23CC5E1244911883A4AC83CD07A38180C3F9E7ED47BA9CD8ACF0331DD83
+                736739C79208F1F805CB00D140989974FBCEE6FE81E1E6E6035353F7FBBA3B80
+                27083E6E197211E64061CC41263D0755994B177148825F3957325754946D0B87
+                B30707863717ACEFEB3AAD06B99558F2B13609081C5203F1C2994F42680B7ACD
+                CEE6D1F19B4BF3F3BB9B9B239185BEF6B3C0E38828A0699665316E514A19B352
+                AC91802841C6AB86694A316755D5D6854259DDDDDD613D585E51D47DF63B200E
+                879E0D2824C965263D817B9BEB349CBDB57A7BFFE088B5108150C6EEBDCD0A37
+                DA4E1DB3CD8834508A80C027DAA49A1010139A258A96B9FFD0911FE616AF5CE9
+                6391593D37BBAAA2E4624707B0B8301487D4B08C431290F4DC7E56E3BA3A9040
+                5D53F3E5FE01732922E298ADBCFBDEAF661E4F0E5CEE31E28B0AC5E3598E7888
+                1CAEB2D04910CA19D5439915D5DBB357E49F3EFEAD589F829693B5B5AAA2E7DC
+                F7C04DC9453B3D00A8AED972CF0F25CD4D38011AE04CD9DE7468706434F6E491
+                B047B46D3DBCB3697F22B6D4DB718A5254590275CDB97B4261E1B8286EC17534
+                D26D0DFBF40CFD42D769882E8ADB4A40CF595D5A567CB5EB2C3322425B9C796C
+                0137FA3A22F2EC3CCDFE7192EA5935B507AE0C8E988B8F4023C297E07E446F3E
+                7448E1D677C7FE0D10C3A3AB2AD288A96AC0302C2518B62D0A96BAF7E06106B4
+                ADFD34C4664828400C9BD93494B7A6A8B0E06AF7298E4AF7A2A417139803E379
+                8070EF9A1D0747C66F46171E965494648733BB2F5C0086C2D71A0FBE1F59581C
+                BA788E25163831A4BF1612151E550D6FDDD99C959379FEF817C06C2D23AFA1A1
+                F1E1BD3BE3A323C1FCD55B0AD7F7777E2BE867A7620595890D272F04A465D4D5
+                B75E1D1A4DCC3FD850BC79F3864D8944A2ABA7CB588C829E55DFB4D75A8CF45E
+                388372D2429A1933110A307DC7EE7D18652E75B743EC492867E5AE5D8798C986
+                AF5E7A78FFAEB27265F5D6E2FE8BDF19D17832E6A3CA1C1FF81280A48486C6AE
+                C797A60BB66C52812E46E205C595ED1D6D6CF13128C1A6FDBFD6F5D0A963FF04
+                16016AA078F61FFE53226E75B59FB09037819C770F7FD07FB93F2BA49BD1F9C9
+                87933433A3A478C3D5CE13A9682D01A5DCCD73001174305C6BD8FD5E5FFF104A
+                684B65693C12BD7BFD7661757D6E6E6E4FC7F71C2965E9F52D2D0BB3D323BD9D
+                18696A1A1A56E56D3CFED557604582D9D97B5A0E8F8CDDB8373258505E165F98
+                9BBC7D4B7B73557555E9C5335F692A33CD94CAC023D0F3482D4C39905959B567
+                F8DA0DC39CDB52B8717176FEE1C387DC4C94D7EDCCCD79BBABB3DD8C3E860003
+                9542C22AAF6F7E7345EED993C72061E6E4ADABD95E777B62ECD6F5115C69EDC6
+                0216332627A6F4DC55A5455B2EB77F23BD6B8AD490CC6E5EA032355CB3BD65EC
+                C6EDC80F773796146A44B9363800148FA6E5AFAB2C2BAB3877E63F767C16EDB9
+                A1F55056F88D93FF3D06D1592D18DE77E083C191E10777FA000CDC61CBD69AA5
+                99C8E4CD0975E59AF2D2E2FEAE53CC8A78FBF9FD107D112025545BDF3A383A1E
+                9F7FB0A9A450E1647CA81F480CA80A7666697563CE1BF9173A3BEAEA77E4E565
+                7DF3E5DF24EB5634EDDA373D35353AD4279C0286084237949643DCBE3D7627F0
+                E69A8AB292CB1D272520FEB300BA029090F7D18F67166C6D282DD93A33F5A0F3
+                FC696ECE124D6B697DFFDEE483D1BE2EE9FA6D504536D4D47A68E4CAC0DCDCE2
+                B686BD13776F3E18EFD334E490F9EA2A7B9684542A7C9CC8B930EE133D33FFAD
+                C452D48CC481065B5B5B07872EDFBF332EBCB0A6881297AB7B7EF91B0C235DE7
+                CFBC7BB0F5D2C0C0A3EB439A6E98714F65CB48FD1A803082E0B14DDB82802A52
+                50A2097B55838D8DCD4B8B912B3D6D402D9103D92280EC3C70989170D7F9F3FB
+                F6360E0F0F4C4DDE052501D613055348E918891B375F1FD0A0A628961DE34E30
+                2619321BD49A0EB64C4F4D8EF5F5124E39678150286FF5BAB51BAA6206191E1D
+                A9AFABBD353670FFD6388442B9ABB367EF0C2413849F019074AC4C0970C33480
+                864474E381F78F1EFDFA1F1F8B44DCC02A8056D5D405C22B57AD2E3A71EAECFE
+                96BDE7CE9C8CCFCD80651DFCF0B7D3531337FADBE69F4CFBB2F89F04A81FD585
+                FAB0886C0DA81A60286519BFFBE35F3EFFEB2782C8A8116E6FA9A82D28AC9C78
+                303FF3642E3B37308AA926E32423FBC8EF3F8A46E7DA8F7F393F7BDF23B12FD4
+                FF0820EA03A4D7EE68191E198FCE4F2320E4F0F54104249227AE284C1449E892
+                82100B7C78F4A32F3EFD545A5614145B1408E15C88B0B5656599598191EEAE95
+                EFBCBDA3BEF162DFC00FF7EF417C865253264F4F5516C40DFEFE415D3F4D4592
+                5556BD637361F1D79F7F5E505686392B866C60092C88DCB28F8AE20613DA3F1C
+                FDF3679F7D22D22E4489991386724DC77C704D51F98A9C55636363070FEC696F
+                3B33373589A045966B7819BE5BD73A7BBA109F0D485C286841B476C7AE77D6AC
+                9D98BCFFE4C9DCED51E4634CA48A5C93AD194B6648E123478E7CF9AFBF0366B4
+                440F646619460C90614AB0A0B48A803E3333F3D6EA15C3BD1DA0DAA2FA41F591
+                24ADA9D76C60C9521A9E0508D1A8B2BA131960757D437149594F4FEFF56BFD60
+                CD7B22766A70747D6A4979F9C8F06504F7C6AACD9555B58FA6A716976298F06F
+                58BFB1F34247794571C2880C5FEA104E95E241B00A00371F7A09404E5B483C47
+                B500132529D6BF81B28A4AAC32C6062F1125E15666525D4CA4C554E857D490B4
+                ACA2B1B2AADEB4D9DC7C64613EDADD73B1B464D3DA75AB4F9EFA869951B0503C
+                862027254CE49F1492AD88E7014A4D539410553566884C3E10CA34620B6EF9E2
+                94F14E9189686CC900343A53CDC97B7B69296645EDACDC5F6CABADC9CFCFF8E2
+                B38F4527C888CA778578184B12E82501B99C174366E2528F5C1A25C7B2908BC2
+                50A4F7625A55544B1C5796B05A48C84C5CEADBEAF6151515B5B57F3B79FB9A57
+                86DB6A40B10CD9B1E00E7D9D161980D725FB5140947A1D3C894CD1743B61B906
+                28EFCB1E818D0460CE79A9672D221710D07257E6E3B873F7461CAB2894219E04
+                F96633E27A4422D993EC63A600D1F44ACF27232C8629B1452415DB12A23A5D15
+                EA2EE47A3606A6A2109BF12426A2A8B8B1C77DF1A988DE8DE17CD584442DA70A
+                F300A5A94CF5B7575E7210B765E30C3BAD0BB88C883FDAEC527DD7A9429E7837
+                98EFDE0BB080579383DB6BF3FA3BBE83BA4F3EAFF5966A08FBF7253EA4CBA02C
+                4796AAC39343E6B99EBBA7B27DEBF50878EA99B4F89006E819DB2555465F0650
+                5AD48364138E27B9C88999F60E87E5F89F21A7B48D88D70AF6DD78DAF2FC2BA5
+                CEABCA960D5A4D22B934F727A469CA75A6BD1F2D9EBD3E05CF86D3B1BF262039
+                97D6DD66C9BEA5B7C6FF03907F51FE5407370548F1103EF5F3C8B25F3CBC4FE7
+                778FD70094022137667ED5A40352A5FC6CEF8795170212E6F53F4A666D0C4957
+                E8010000000049454E44AE426082}
+              Proportional = True
+              ExplicitLeft = 16
+              ExplicitWidth = 121
+            end
+          end
+        end
+        object pnRodapeEsquerda: TPanel
+          AlignWithMargins = True
+          Left = 0
+          Top = 425
+          Width = 343
+          Height = 58
+          Margins.Left = 0
+          Margins.Top = 8
+          Margins.Right = 0
+          Margins.Bottom = 0
+          Align = alBottom
+          BevelOuter = bvNone
+          Color = 15456255
+          ParentBackground = False
+          TabOrder = 3
+          object Label8: TLabel
+            Left = 6
+            Top = 3
+            Width = 86
+            Height = 15
+            Caption = 'F2 - Nova venda'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -12
+            Font.Name = 'Segoe UI'
+            Font.Style = []
+            ParentFont = False
+          end
+          object Label9: TLabel
+            Left = 6
+            Top = 21
+            Width = 93
+            Height = 15
+            Caption = 'F3 - Fechar venda'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -12
+            Font.Name = 'Segoe UI'
+            Font.Style = []
+            ParentFont = False
+          end
+          object Label10: TLabel
+            Left = 6
+            Top = 40
+            Width = 104
+            Height = 15
+            Caption = 'F4 - Cancelar venda'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -12
+            Font.Name = 'Segoe UI'
+            Font.Style = []
+            ParentFont = False
+          end
+          object Label11: TLabel
+            Left = 142
+            Top = 3
+            Width = 180
+            Height = 15
+            Caption = 'ESC - Cancelar venda / Fechar tela'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -12
+            Font.Name = 'Segoe UI'
+            Font.Style = []
+            ParentFont = False
+          end
+          object Label12: TLabel
+            Left = 142
+            Top = 21
+            Width = 111
+            Height = 15
+            Caption = 'DEL - Excluir produto'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clWindowText
+            Font.Height = -12
+            Font.Name = 'Segoe UI'
+            Font.Style = []
+            ParentFont = False
+          end
+        end
+      end
+      object pnCorpoDireita: TPanel
+        Left = 353
+        Top = 5
+        Width = 711
+        Height = 483
+        Align = alClient
+        BevelOuter = bvNone
+        Padding.Top = 5
+        TabOrder = 1
+        object pnRodapeDireita: TPanel
+          AlignWithMargins = True
+          Left = 0
+          Top = 425
+          Width = 711
+          Height = 58
+          Margins.Left = 0
+          Margins.Top = 8
+          Margins.Right = 0
+          Margins.Bottom = 0
+          Align = alBottom
+          BevelOuter = bvNone
+          Color = 15456255
+          Padding.Right = 5
+          ParentBackground = False
+          TabOrder = 0
+          object Panel4: TPanel
+            Left = 0
+            Top = 0
+            Width = 353
+            Height = 58
+            Align = alLeft
+            BevelOuter = bvNone
+            Color = 15456255
+            ParentBackground = False
+            TabOrder = 0
+            object Label13: TLabel
+              Left = 6
+              Top = 6
+              Width = 53
+              Height = 15
+              Caption = 'Venda n'#176': '
+              Font.Charset = ANSI_CHARSET
+              Font.Color = clWindowText
+              Font.Height = -12
+              Font.Name = 'Segoe UI'
+              Font.Style = []
+              ParentFont = False
+            end
+            object Label16: TLabel
+              Left = 182
+              Top = 6
+              Width = 65
+              Height = 15
+              Caption = 'Data venda: '
+              Font.Charset = ANSI_CHARSET
+              Font.Color = clWindowText
+              Font.Height = -12
+              Font.Name = 'Segoe UI'
+              Font.Style = []
+              ParentFont = False
+            end
+            object lbDBVendaNumero: TDBText
+              Left = 65
+              Top = 6
+              Width = 101
+              Height = 19
+              DataField = 'ID'
+              DataSource = DS_VendasCadastrar
+            end
+            object lbDBVendaData: TDBText
+              Left = 253
+              Top = 6
+              Width = 81
+              Height = 19
+              DataField = 'DATA'
+              DataSource = DS_VendasCadastrar
+            end
+            object Label18: TLabel
+              Left = 182
+              Top = 31
+              Width = 67
+              Height = 15
+              Caption = 'Hora venda: '
+              Font.Charset = ANSI_CHARSET
+              Font.Color = clWindowText
+              Font.Height = -12
+              Font.Name = 'Segoe UI'
+              Font.Style = []
+              ParentFont = False
+            end
+            object lbDBVendaHora: TDBText
+              Left = 255
+              Top = 31
+              Width = 81
+              Height = 19
+              DataField = 'HORA'
+              DataSource = DS_VendasCadastrar
+            end
+          end
+          object Panel5: TPanel
+            Left = 495
+            Top = 0
+            Width = 211
+            Height = 58
+            Align = alRight
+            BevelOuter = bvNone
+            Color = 15456255
+            ParentBackground = False
+            TabOrder = 1
+            object Label17: TLabel
+              AlignWithMargins = True
+              Left = 0
+              Top = 0
+              Width = 211
+              Height = 21
+              Margins.Left = 0
+              Margins.Top = 0
+              Margins.Right = 0
+              Align = alTop
+              Caption = 'Total da venda:'
+              Font.Charset = ANSI_CHARSET
+              Font.Color = clWindowText
+              Font.Height = -16
+              Font.Name = 'Segoe UI'
+              Font.Style = [fsBold]
+              ParentFont = False
+              ExplicitWidth = 116
+            end
+            object edtTotalDaVenda: TDBEdit
+              Left = 0
+              Top = 24
+              Width = 211
+              Height = 29
+              Align = alTop
+              DataField = 'TOTAL_LIQUIDO'
+              DataSource = DS_VendasCadastrar
+              Font.Charset = DEFAULT_CHARSET
+              Font.Color = clWindowText
+              Font.Height = -16
+              Font.Name = 'Segoe UI'
+              Font.Style = [fsBold]
+              ParentFont = False
+              TabOrder = 0
+            end
+          end
+        end
+        object DBGrid1: TDBGrid
+          Left = 0
+          Top = 5
+          Width = 711
+          Height = 412
+          Align = alClient
+          DataSource = DS_VendasItensListar
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'Segoe UI'
+          Font.Style = []
+          ParentFont = False
+          TabOrder = 1
+          TitleFont.Charset = DEFAULT_CHARSET
+          TitleFont.Color = clWindowText
+          TitleFont.Height = -12
+          TitleFont.Name = 'Segoe UI'
+          TitleFont.Style = [fsBold]
+          Columns = <
+            item
+              Expanded = False
+              FieldName = 'ID_PRODUTO'
+              Title.Caption = 'C'#243'd. Produto'
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'PRODUTONOME'
+              Title.Caption = 'Produto'
+              Width = 218
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'QUANTIDADE'
+              Title.Caption = 'Qtde.'
+              Width = 50
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'VALOR_UNITARIO'
+              Title.Caption = 'V. Unit'#225'rio'
+              Width = 70
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'TOTAL_BRUTO'
+              Title.Caption = 'T. Bruto'
+              Width = 70
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'DESCONTO'
+              Title.Caption = 'Desconto'
+              Width = 70
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'ACRESCIMO'
+              Title.Caption = 'Acr'#233'scimo'
+              Width = 70
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'TOTAL_LIQUIDO'
+              Title.Caption = 'T. L'#237'quido'
+              Width = 70
+              Visible = True
+            end
+            item
+              Expanded = False
+              FieldName = 'ID'
+              Title.Caption = 'C'#243'digo'
+              Visible = True
+            end>
+        end
+      end
+    end
+  end
+  object DS_VendasCadastrar: TDataSource
+    DataSet = ModelVendasDM.QVendasCadastrar
+    Left = 795
+    Top = 497
+  end
+  object DS_VendasItensListar: TDataSource
+    DataSet = ModelVendasDM.QVendasItensListar
+    Left = 613
+    Top = 170
+  end
+  object DS_VendasItensCadastrar: TDataSource
+    DataSet = ModelVendasDM.QVendasItensCadastrar
+    Left = 283
+    Top = 281
+  end
+end
